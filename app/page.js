@@ -142,7 +142,7 @@ export default function Home() {
   return (
     <>
       <header className="top">
-        <a className="logo" href="/"><span className="mark">&gt;_</span> PyCLI Studio</a>
+        <a className="logo" href="/"><img className="mark" src="/brand/pycli-studio-logo.png" alt="" width="30" height="30" /> PyCLI Studio</a>
         <nav>
           <a href="#scaffolder">Scaffolder</a>
           <a href="#simulator">Simulator</a>
